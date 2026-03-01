@@ -37,8 +37,8 @@ A clean, modern, and fully responsive **Portfolio Website** built using **React.
 | 🏠 **Home** | Introduction section with profile image |
 | ⚙️ **Skills** | Lists all skills with animated percentage bars |
 | 💼 **Work** | Displays all projects with links to live sites & GitHub repos |
-| 👨‍💻 **About** | Aadarsh’s journey and background |
-| 📬 **Connect** | Contact info + YouTube channel link |
+| 👨‍💻 **About** | Dibyo’s journey and background |
+| 📬 **Connect** | Contact info  |
 
 ---
 
